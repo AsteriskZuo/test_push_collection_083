@@ -17,6 +17,11 @@ end
 target 'test_push_collection_083' do
   config = use_native_modules!
 
+  pod 'GoogleUtilities', :modular_headers => true
+  pod 'FirebaseAuthInterop', :modular_headers => true
+  pod 'FirebaseAppCheckInterop', :modular_headers => true
+  pod 'RecaptchaInterop', :modular_headers => true
+    
   use_react_native!(
     :path => config[:reactNativePath],
     # An absolute path to your application root.

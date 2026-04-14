@@ -7392,6 +7392,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-native-chat-sdk@npm:^1.14.0":
+  version: 1.14.0
+  resolution: "react-native-chat-sdk@npm:1.14.0"
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 10c0/c84b8fc6ea76e05fb64e51ab5026da1e665f3443f44af6d99ab5059a8ed553c09392eb6dec4eccc48d15cf8434cecc849c1fe0dafbce39016545e2028f6ac415
+  languageName: node
+  linkType: hard
+
+"react-native-push-collection@file:/Users/asterisk/Output/npm/react-native-push-collection-1.0.1::locator=test_push_collection_083%40workspace%3A.":
+  version: 1.0.1
+  resolution: "react-native-push-collection@file:/Users/asterisk/Output/npm/react-native-push-collection-1.0.1#/Users/asterisk/Output/npm/react-native-push-collection-1.0.1::hash=524b1a&locator=test_push_collection_083%40workspace%3A."
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 10c0/b5dadcb3d13d584d9a24af03a681c5a5839d09223b2b352295b3007325544bd8427a357a5f5a2ce0e2ae5423f8257153530d419fec0180ba19d69ea8c15e7822
+  languageName: node
+  linkType: hard
+
 "react-native-safe-area-context@npm:^5.5.2":
   version: 5.7.0
   resolution: "react-native-safe-area-context@npm:5.7.0"
@@ -8348,6 +8368,8 @@ __metadata:
     prettier: "npm:2.8.8"
     react: "npm:19.2.0"
     react-native: "npm:0.83.2"
+    react-native-chat-sdk: "npm:^1.14.0"
+    react-native-push-collection: /Users/asterisk/Output/npm/react-native-push-collection-1.0.1
     react-native-safe-area-context: "npm:^5.5.2"
     react-test-renderer: "npm:19.2.0"
     typescript: "npm:^5.8.3"
